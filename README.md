@@ -30,6 +30,8 @@ Questions or ideas? Join the [discussion in the Home Assistant Community](https:
 
 Works with any window contact (Zigbee, Z-Wave, Homematic, Shelly …) and any climate entity. Background, cheap window contacts and a Better Thermostat alternative: **[Window Open, Heating On? Home Assistant Reminds the Kids – and Turns the Heating Down](https://raspberry.tips/en/smart-home/window-open-heating-off-home-assistant)** (German version: [Fenster offen, Heizung an?](https://raspberry.tips/smart-home/fenster-offen-heizung-aus-home-assistant)).
 
+Questions or ideas? Join the [discussion in the Home Assistant Community](https://community.home-assistant.io/t/window-open-heating-down-restore-previous-mode-incl-auto-when-all-windows-are-closed/1037404).
+
 ## Installation
 
 Click the import button above, or in Home Assistant go to **Settings → Automations & scenes → Blueprints → Import blueprint** and paste the link to the YAML file. Then create an automation from the blueprint.
@@ -38,7 +40,7 @@ Both blueprints need Home Assistant 2024.10 or newer.
 
 ## Feedback
 
-Found a bug or have an idea? Open an issue, or reply in the [community thread for the NFC reminder](https://community.home-assistant.io/t/nfc-reminder-that-keeps-nagging-until-you-scan-the-tag-dishwasher-laundry-medication/1035964). Pull requests are welcome.
+Found a bug or have an idea? Open an issue, or reply in the community thread for the [NFC reminder](https://community.home-assistant.io/t/nfc-reminder-that-keeps-nagging-until-you-scan-the-tag-dishwasher-laundry-medication/1035964) or the [window blueprint](https://community.home-assistant.io/t/window-open-heating-down-restore-previous-mode-incl-auto-when-all-windows-are-closed/1037404). Pull requests are welcome.
 
 ## License
 
