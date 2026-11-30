@@ -18,6 +18,8 @@ Stick a cheap NFC tag where the task happens (dishwasher, washing machine, pill 
 
 Needs the Home Assistant Companion app on the phones (iOS or Android). How to write the tags with the app or with a PN532 reader on a Raspberry Pi: **[Home Assistant NFC Tags: Reminders That Stop When It's Done](https://raspberry.tips/en/smart-home/home-assistant-nfc-tags-reminders)** (German version: [NFC-Tags in Home Assistant](https://raspberry.tips/smart-home/nfc-tags-in-home-assistant-erinnerung)).
 
+Questions or ideas? Join the [discussion in the Home Assistant Community](https://community.home-assistant.io/t/nfc-reminder-that-keeps-nagging-until-you-scan-the-tag-dishwasher-laundry-medication/1035964).
+
 ## Window open → heating down, all closed → restore
 
 - Select every window and door contact in the room. The heating only comes back when **none** of them reports open. A contact that has gone unavailable (flat battery, lost connection) does not keep the room cold.
@@ -36,7 +38,7 @@ Both blueprints need Home Assistant 2024.10 or newer.
 
 ## Feedback
 
-Found a bug or have an idea? Open an issue. Pull requests are welcome.
+Found a bug or have an idea? Open an issue, or reply in the [community thread for the NFC reminder](https://community.home-assistant.io/t/nfc-reminder-that-keeps-nagging-until-you-scan-the-tag-dishwasher-laundry-medication/1035964). Pull requests are welcome.
 
 ## License
 
